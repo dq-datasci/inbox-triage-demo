@@ -1,0 +1,13 @@
+id,received_at,customer_name,customer_email,subject,body
+T-1001,2026-12-01 08:12,Laura Méndez,laura.mendez@example.com,Me cobraron dos veces,"Hola, revisando mi tarjeta veo que me cobraron dos veces el pedido 4821. Necesito que me devuelvan uno de los cobros, es urgente porque es fin de mes."
+T-1002,2026-12-01 09:40,James Carter,james.carter@example.com,Package never arrived,"My package was supposed to arrive last Friday and the tracking hasn't moved in 6 days. Can you tell me where it is?"
+T-1003,2026-12-01 10:05,Ana Torres,ana.torres@example.com,No puedo iniciar sesión,"Desde ayer no puedo iniciar sesión en mi cuenta, dice que la contraseña es incorrecta pero no la cambié."
+T-1004,2026-12-01 11:30,Priya Nair,priya.nair@example.com,Love the new collection!,"Just wanted to say thank you, the new winter collection is great and the delivery was super fast."
+T-1005,2026-12-01 13:02,Diego Rojas,diego.rojas@example.com,La app no funciona,"La app se cierra sola cada vez que intento pagar. Ya la reinstalé y sigue igual. Es la tercera vez que les escribo y nadie responde, es inaceptable."
+T-1006,2026-12-02 08:45,Emily Watson,emily.watson@example.com,Wrong invoice amount,"The invoice for order 5110 shows 89 USD but the checkout said 79 USD. Please send a corrected invoice."
+T-1007,2026-12-02 09:15,Carlos Gutiérrez,carlos.gutierrez@example.com,Quiero cancelar mi suscripción,"Quiero cancelar mi suscripción inmediatamente. El servicio fue pésimo y si no se resuelve hablaré con un abogado."
+T-1008,2026-12-02 10:20,Mei Lin,mei.lin@example.com,Question about sizes,"Do your jackets run small? I'm usually a medium but I'm not sure which size to order."
+T-1009,2026-12-02 12:00,Sofía Paz,sofia.paz@example.com,Sugerencia para la tienda,"Me encanta la tienda. Una sugerencia: sería genial poder filtrar los productos por color."
+T-1010,2026-12-02 14:35,Tom Becker,tom.becker@example.com,Error at checkout,"I get an error 'payment method declined' at checkout, but my card works everywhere else. This is the worst experience, I'm really disappointed."
+T-1011,2026-12-03 08:05,Lucía Herrera,lucia.herrera@example.com,El paquete llegó dañado,"El paquete llegó con la caja rota y uno de los platos venía partido. Adjunto fotos. ¿Cómo hacemos el cambio?"
+T-1012,2026-12-03 09:50,Noah Kim,noah.kim@example.com,Change email on my account,"I'd like to change the email address linked to my account to my new work email. How can I do that?"
